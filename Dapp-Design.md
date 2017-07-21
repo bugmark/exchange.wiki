@@ -1,3 +1,8 @@
+# Table of Contents
+
+1. [Functional Specs](#functional-specs)
+
+## Functional Specs
 
 [[Dapp-V0-Functional-Specs|Dapp-V0-Functional-Specs]] - basic success flow of minimal smart contract
 
