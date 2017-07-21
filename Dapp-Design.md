@@ -7,7 +7,7 @@
 
 [[https://github.com/mvscorg/xdmarket/wiki/images/bugmarket_ipc_discussion.png]]
 
-## Big list of features we want 
+## Big list of potentially Crazy feature ideas
 
 ### Dapp
 
