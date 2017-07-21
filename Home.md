@@ -4,21 +4,17 @@ We are developing a decentralized market to connect peer-production to capital i
 
 # Repo Organization
 
-This repo has the Dapp code.  See the User Docs repo for an intro.
+This repo contains:
 
-NOTE: We are in the process of renaming and consolidating these repos, and we will probably add one or more repos for payout algorithms at some point.
-
-## Decentralized App: [xdmarket](https://github.com/mvscorg/xdmarket/) - public
-
-## User docs: [mozdm-design](https://github.com/mvscorg/mozdm-design) - public
-
-## Oracle and Web2 app: [mvscim](https://github.com/mvscorg/mvscim) - public
+* Oracles
+* Web2 admin apps for the Oracles
+* The Market Dapp and associated contracts
+* Example Payout and Scoring Algos
+* User Documentation
 
 # Status: 
 
-Milestones here: https://github.com/richbodo/xdmarket/milestones
-
-Intro slide deck here: https://drive.google.com/open?id=19ykpjbNOn2W_DXdFCgUqVUjrLkNRIIkdLD3F1UW6J-k
+Milestones here: https://github.com/mvscorg/bugmark/milestones
 
 Send email to the mailing list (link in the sidebar): moz_xdmarket@googlegroups.com
 
@@ -32,11 +28,12 @@ Please see the [[Development Environment|Development Environment]] page to get s
 
 See the [[Dapp Design|Dapp Design]] page to discuss the prototype for now.
 
-# D
+# Demo
 
 We are not ready for a demo, but we will want to do this to get feedback, so Don has started prepping an outline:
 
 https://docs.google.com/document/d/1kXR05L6qgmfwwtaEBCHO0pmpcR-pAI6P6S6D2viA2NE/edit
 
+Once we hit M1 and our demo is out, we'll change that description page to a live Dapp/Web2 demo link on testnet.
 
 
