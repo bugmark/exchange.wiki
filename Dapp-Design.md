@@ -1,6 +1,9 @@
 # Table of Contents
 
 1. [Functional Specs](#functional-specs)
+1. [IPC Discussion](#ipc-discussion)
+1. [Comparables](#comparables)
+1. [Potentially Crazy Feature Ideas](#feature-ideas)
 
 ## Functional Specs
 
@@ -12,7 +15,19 @@
 
 [[https://github.com/mvscorg/xdmarket/wiki/images/bugmarket_ipc_discussion.png]]
 
-## Big list of potentially Crazy feature ideas
+## Comparables
+
+List here projects with design elements that we might want to emulate
+
+- Augur https://app.augur.net/
+- Gnosis https://gnosis.pm/
+- Good Judgement https://www.gjopen.com/
+- Iowa Electronic Markets http://tippie.biz.uiowa.edu/iem/
+- Inkling https://home.inklingmarkets.com
+- Predictious https://www.predictious.com/
+- Predictit https://www.predictit.org/
+
+## Feature ideas
 
 ### Dapp
 
