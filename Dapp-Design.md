@@ -33,6 +33,8 @@ List here projects with design elements that we might want to emulate
 
 * Futures - as described elsewhere
 
+* Odds - 10:1 - I give you 10 bucks if x happens, you give me 1 if not.
+
 * Payout algo contracts for installment or other payout mechanisms
 
 * Scoring algo contracts for user reputation
