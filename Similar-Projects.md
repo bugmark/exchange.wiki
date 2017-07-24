@@ -6,8 +6,18 @@
 
 # Open Source Bounty systems 
 
-## That take cryptocurrency and work
+[StandardBounties](https://github.com/ConsenSys/StandardBounties)
 
-CommitEth - https://github.com/status-im/commiteth
+## That take cryptocurrency and are in production
+
+[CommitEth](https://github.com/status-im/commiteth)
 
 # Open Source Prediction Markets 
+
+[Gnosis](https://docs.gnosis.pm/en/latest/)
+
+[Augur](https://github.com/AugurProject/augur)
+
+## That take crytpocurrency and are in production
+
+Hrmmm...not many.
