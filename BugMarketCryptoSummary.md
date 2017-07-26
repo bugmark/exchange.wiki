@@ -11,6 +11,8 @@ The Byzantine Generals problem: You are trying to do something that will only wo
 
 Solutions generally involve securing communications first and a system of voting second.
 
+(TBD: Hash functions, public key crypto)
+
 ### HashCash
 
 HashCash is a proof-of-work (PoW) system that was designed to eliminate spam.
