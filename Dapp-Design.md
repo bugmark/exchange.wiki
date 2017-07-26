@@ -29,7 +29,7 @@ List here projects with design elements that we might want to emulate
 
 ## Feature ideas
 
-### Dapp
+### Dapp Feature ideas
 
 * Futures - as described elsewhere
 
@@ -53,7 +53,7 @@ List here projects with design elements that we might want to emulate
 
 * Restrict reward to a github ID - "I will pay X if Y is closed by DATE by PERSON" 
 
-### Oracle feature ideas (should move to oracle repo):
+### Oracle feature ideas:
 
 * Feedback to github of market data.  Start with a repo badge (https://github.com/dwyl/repo-badges) to take you to the market, and then see if we can extend that on a per-issue basis somehow, perhaps by allowing the oracle to use labels.
 
@@ -63,4 +63,4 @@ List here projects with design elements that we might want to emulate
 
 * Need to coordinate with Malvika to see what kind data researchers can use to learn how we might collect it into reports.  We need researchy-type questions so we can start to see what should be collected, i.e. How effective are arbitraguers in addressing project management needs?  How effective are they as recruiters?
 
-**See also:** [User Docs](https://mvscorg.github.io/mozdm-design/)
+**See also:** [User Docs](https://github.com/mvscorg/bugmark-design)
