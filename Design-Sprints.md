@@ -8,12 +8,12 @@
 
 Suggested format loosely based on GV Sprint book consisting of six steps:
 
-0. A final-decider/tie-breaker is appointed.  A design sprint team assembled.  
-1. Vision - an actual visualization of success.
-2. User journeys - list out all the user journeys
-3. Feature poker - tease out the features from the journeys - stake weighted voting on features
-4. Mocks - wireframes of each step in the journeys
-5. Planning - milestones - issues
+0. **Assemble** -  final-decider/tie-breaker is appointed.  A design sprint team assembled.  
+1. **Vision** - an actual visualization of success.
+2. **User journeys** - list out all the user journeys
+3. **Feature poker** - tease out the features from the journeys - stake weighted voting on features
+4. **Mocks** - wireframes of each step in the journeys
+5. **Planning** - milestones - issues
 
 At every step, participants create on their own version of that steps work, present their version, unify their version with everyone elses (voting/deciding as needed), then get expert feedback, mod based on feedback as needed.
 
