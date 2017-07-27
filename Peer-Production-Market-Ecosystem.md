@@ -5,9 +5,9 @@ Dons comments on transaction costs, etc.
 
 https://blog.zgp.org/incentivizing-production-of-information-goods/
 
-CrowdSourcing - low t cost - low rewards - simple 
-IssueMarkets - med t cost - med rewards 
-CrowdFunding - larger t cost - med-large rewards
+* CrowdSourcing - low t cost - low rewards - simple 
+* IssueMarkets - med t cost - med rewards 
+* CrowdFunding - larger t cost - med-large rewards
 
 Notes on potential market-driven orgs supporting peer-production:
 
