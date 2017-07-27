@@ -4,7 +4,7 @@
 1. [Suggested Format](#suggested-format)
 1. [Sprints Planned](#sprints-planned)
 
-#Suggested Format
+# Suggested Format
 
 Suggested format loosely based on GV Sprint book:
 
@@ -27,7 +27,7 @@ Useful steps to insert for this project (we could do them as step 3 and a half):
 A) Incentivzation analysis for all actors - incentivization spreadsheet - previously covered
 B) Economic design - an economic data flow diagram - do we need intermediate units of account?
 
-#Sprints Planned
+# Sprints Planned
 
 ### July 27, 2017
 
