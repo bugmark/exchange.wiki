@@ -3,6 +3,8 @@
 
 [[Design Sprints|Design Sprints]]
 
+[[Peer Production Market Ecosystem|Peer Production Market Ecosystem]]
+
 [Mailing List (Google Group)](https://groups.google.com/forum/#!forum/moz_xdmarket)
 
 [Chat Room (Slack)](https://mvscteam.slack.com/messages)
