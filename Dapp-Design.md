@@ -8,25 +8,29 @@
 
 ## User Stories
 
+####Emoji
+
 `Joe wants emoji on his blog. Joe sees that the project has an existing bug 31337: "Add emoji support." Joe proposes a smart contract: I will invest $9 if I can collect $10 on Sept. 1 if bug 31337 is unfixed. Jane sees the smart contract proposal. She counter-offers: I will invest $1 and collect $10 on Sept. 1 if bug 31337 is fixed. The smart contract is formed automatically. Joe invests $9.25 and Jane invests $1.25. Jane fixes the bug and the project maintainer closes it. She receives $10. The oracle that closed the smart contract receives $0.50.`
 
-`Jane writes a program to analyze security data and runs a study that shows that libraries that have substantial code formatting changes without adding new test code are more likely to have security issues discovered. She makes a list of libraries with this property, and, for each one. proposes to enter into a futures contract that will pay her if an entry in the CVE database contains a link to the library.
+#### CVE
 
-Frank maintains an image thumbnailing library that he believes is an exception to Jane's theory, because he has fuzz-tested and audited it. He forms one contract with Jane on his own library.
+`Jane writes a program to analyze security data and runs a study that shows that libraries that have substantial code formatting changes without adding new test code are more likely to have security issues discovered. She makes a list of libraries with this property, and, for each one. proposes to enter into a futures contract that will pay her if an entry in the CVE database contains a link to the library.`
 
-Mary is making a web site. She needs a library for image thumbnailing, so she looks at the market to see where it predicts that vulnerabilities will be found. She chooses Frank's library. Later she signs up with a service that will buy "CVE discovered" futures on all of a site's dependencies, in order to lower the risk of unpredictable updates by incentivizing more work like Frank's.`
+`Frank maintains an image thumbnailing library that he believes is an exception to Jane's theory, because he has fuzz-tested and audited it. He forms one contract with Jane on his own library.`
 
-`Don is a Director of Innovation, leading a new project.  The project stakeholders are economists, software developers and product managers, distributed around the world across many organizations.
+`Mary is making a web site. She needs a library for image thumbnailing, so she looks at the market to see where it predicts that vulnerabilities will be found. She chooses Frank's library. Later she signs up with a service that will buy "CVE discovered" futures on all of a site's dependencies, in order to lower the risk of unpredictable updates by incentivizing more work like Frank's.`
 
-The challenge is to get this community to converge around an overall project direction, then for the community to prioritize features during software development.
+#### Feature Poker
+ 
+`Don is a Director of Innovation, leading a new project.  The project stakeholders are economists, software developers and product managers, distributed around the world across many organizations.`
 
-Adding to the challenge: project assets are distributed across multiple repositories.  There is a website repo, the core software, a documentation repository, a presentation repository, and a white-paper repository.
+`The challenge is to get this community to converge around an overall project direction, then for the community to prioritize features during software development.`
 
-Don has access to a brand-new system that provides a distributed version of 'standup poker'.  With this system, Don enters all stakeholders into the project team roster.  Don can periodically allocate tokens to team members. Team members can then vote by publishing futures contracts against issues in the repo issue trackers, funding contracts with their allocated tokens. 
+`Adding to the challenge: project assets are distributed across multiple repositories.  There is a website repo, the core software, a documentation repository, a presentation repository, and a white-paper repository.`
 
-Developers, economists and marketers can take contracts.  At the end of every quarter, a recognition award is given for the project contributor who closes the most contract value.`
+`Don has access to a brand-new system that provides a distributed version of 'standup poker'.  With this system, Don enters all stakeholders into the project team roster.  Don can periodically allocate tokens to team members. Team members can then vote by publishing futures contracts against issues in the repo issue trackers, funding contracts with their allocated tokens. `
 
-
+`Developers, economists and marketers can take contracts.  At the end of every quarter, a recognition award is given for the project contributor who closes the most contract value.`
 
 ## Functional Specs
 
