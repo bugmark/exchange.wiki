@@ -1,6 +1,8 @@
 
 [[Dapp Design|Dapp Design]]
 
+[[Design Sprints|Design Sprints]]
+
 [Mailing List (Google Group)](https://groups.google.com/forum/#!forum/moz_xdmarket)
 
 [Chat Room (Slack)](https://mvscteam.slack.com/messages)
