@@ -21,8 +21,8 @@ Getting everyone to do their own work then merging maximizes ideas and inclusion
 
 Useful steps to insert for this project (we could do them as step 3 and a half):
 
-A) Incentivzation analysis for all actors - incentivization spreadsheet - previously covered
-B) Economic design - an economic data flow diagram - do we need intermediate units of account?
+* A - Incentivzation analysis for all actors - incentivization spreadsheet - previously covered
+* B - Economic design - an economic data flow diagram - do we need intermediate units of account?
 
 # Sprints Planned
 
