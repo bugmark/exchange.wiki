@@ -1,7 +1,11 @@
 
 This page has our notes on our smart contract development environment.  Andy is currently working on a packaged environment that will cover the web2 and web3 environments.
 
-# Dev Environment:
+# Web2 Dev Environment:
+
+See the [readme](https://github.com/mvscorg/bugmark/blob/master/README.md)
+
+# Web3 Dev Environment:
 
 ## Packages:
 
@@ -13,14 +17,6 @@ This page has our notes on our smart contract development environment.  Andy is 
 ### For Dapp development: 
 
 We should develop in solidity and javascript, using the standard libraries provided by [truffle](https://github.com/trufflesuite)(well supported).  Rich is tooling up and getting some simple dapps with tests running under truffle.  Sadly, metamask is our only option for web3 injection and browsing.
-
-### For Oracle development: 
-
-For python development, I recommend piper merriams stuff - it's the gold standard: https://github.com/pipermerriam.  There are other server-side web3 tools available for other languages.  Andy is looking into this.
-
-#### Oraclize.it
-
-Check out Oraclize.it - they have an IDE and code examples and already have TLS-Notary and other confidence enhancing features implemented.  StackExchange uses their service for [a bounty app](http://dapps.oraclize.it/stackexchange-v2/#/stackexchange-v2/) that rewards answers to questions.
 
 ### Available synced ethereum nodes and virts:
 
@@ -86,7 +82,7 @@ https://truffle-box.github.io/
 
 https://github.com/iurimatias/embark-framework/blob/develop/README.md
 
-## Questions 
+## Developer Questions - needs a home
 
 ### Solidity
 
