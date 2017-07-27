@@ -10,7 +10,8 @@ This repo contains:
 * Web2 admin apps for the Oracles
 * The Market Dapp and associated contracts
 * Example Payout and Scoring Algos
-* User Documentation
+
+The [bugmark-design](https://github.com/mvscorg/bugmark-design) repo contains some mocks and user docs.
 
 # Status: 
 
