@@ -2,7 +2,7 @@
 
 # Market Contract - V0 - tooling up
 
-Milestone: https://github.com/mvscorg/xdmarket/milestone/2
+Milestone: https://github.com/mvscorg/bugmark/milestone/2
 
 ## Goal
 

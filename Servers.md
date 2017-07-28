@@ -5,4 +5,4 @@ Currently using [wfpbb](https://manager.linode.com/linodes/dashboard/wfpbb) as a
 
 ## Infura:  
 
-These are geth nodes only. See [Infura setup](https://github.com/mvscorg/xdmarket/wiki/Infura-nodes).  
+These are geth nodes only. See [Infura setup](https://github.com/mvscorg/bugmark/wiki/Infura-nodes).  

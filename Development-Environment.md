@@ -21,7 +21,7 @@ We should develop in solidity and javascript, using the standard libraries provi
 ### Available synced ethereum nodes and virts:
 
 * Linux Virts: We have geth syncing testnet on the linode "wfpbb".  Andy has a linode virt up running a web2 app.
-* Ethereum-only nodes: We have an [Infura setup](https://github.com/mvscorg/xdmarket/wiki/Infura-nodes)
+* Ethereum-only nodes: We have an [Infura setup](https://github.com/mvscorg/bugmark/wiki/Infura-nodes)
 
 ### Step by step (not complete)
 

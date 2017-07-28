@@ -1,7 +1,7 @@
 
 # UI - Market Contract - V0.1
 
-See the milestone: https://github.com/mvscorg/xdmarket/milestone/3
+See the milestone: https://github.com/mvscorg/bugmark/milestone/3
 
 ## Goal
 
@@ -13,7 +13,7 @@ Add a basic Dapp UI that displays the repo, issues, and other issue data.
 
 ## Screenshots
 
-TBD.  The goal here is to keep it really simple and just list the repo and it's issues on one screen, the issue detail on another, and reward detail on a third.  
+TBD.  The goal here is to keep it really simple and just list the repo and its issues on one screen, the issue detail on another, and reward detail on a third.  
 
 Also, we will allow someone to create a reward.  
 

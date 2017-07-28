@@ -40,7 +40,7 @@
 
 ## IPC Discussion
 
-[[https://github.com/mvscorg/xdmarket/wiki/images/bugmarket_ipc_discussion.png]]
+[[https://github.com/mvscorg/bugmark/wiki/images/bugmarket_ipc_discussion.png]]
 
 ## Comparables
 
