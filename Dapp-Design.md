@@ -10,27 +10,92 @@
 
 #### Emoji
 
-`Joe wants emoji on his blog. Joe sees that the project has an existing bug 31337: "Add emoji support." Joe proposes a smart contract: I will invest $9 if I can collect $10 on Sept. 1 if bug 31337 is unfixed. Jane sees the smart contract proposal. She counter-offers: I will invest $1 and collect $10 on Sept. 1 if bug 31337 is fixed. The smart contract is formed automatically. Joe invests $9.25 and Jane invests $1.25. Jane fixes the bug and the project maintainer closes it. She receives $10. The oracle that closed the smart contract receives $0.50.`
+Joe wants emoji on his blog. Joe sees that the project has an existing bug 31337: "Add emoji support." Joe proposes a smart contract: I will invest $9 if I can collect $10 on Sept. 1 if bug 31337 is unfixed. Jane sees the smart contract proposal. She counter-offers: I will invest $1 and collect $10 on Sept. 1 if bug 31337 is fixed. The smart contract is formed automatically. Joe invests $9.25 and Jane invests $1.25. Jane fixes the bug and the project maintainer closes it. She receives $10. The oracle that closed the smart contract receives $0.50.
+
 
 #### CVE
 
-`Jane writes a program to analyze security data and runs a study that shows that libraries that have substantial code formatting changes without adding new test code are more likely to have security issues discovered. She makes a list of libraries with this property, and, for each one. proposes to enter into a futures contract that will pay her if an entry in the CVE database contains a link to the library.`
+Jane writes a program to analyze security data and runs a study that shows that libraries that have substantial code formatting changes without adding new test code are more likely to have security issues discovered. She makes a list of libraries with this property, and, for each one. proposes to enter into a futures contract that will pay her if an entry in the CVE database contains a link to the library.
 
-`Frank maintains an image thumbnailing library that he believes is an exception to Jane's theory, because he has fuzz-tested and audited it. He forms one contract with Jane on his own library.`
+Frank maintains an image thumbnailing library that he believes is an exception to Jane's theory, because he has fuzz-tested and audited it. He forms one contract with Jane on his own library.
 
-`Mary is making a web site. She needs a library for image thumbnailing, so she looks at the market to see where it predicts that vulnerabilities will be found. She chooses Frank's library. Later she signs up with a service that will buy "CVE discovered" futures on all of a site's dependencies, in order to lower the risk of unpredictable updates by incentivizing more work like Frank's.`
+Mary is making a web site. She needs a library for image thumbnailing, so she looks at the market to see where it predicts that vulnerabilities will be found. She chooses Frank's library. Later she signs up with a service that will buy "CVE discovered" futures on all of a site's dependencies, in order to lower the risk of unpredictable updates by incentivizing more work like Frank's.
+
 
 #### Feature Poker
  
-`Don is a Director of Innovation, leading a new project.  The project stakeholders are economists, software developers and product managers, distributed around the world across many organizations.`
+Don is a Director of Innovation, leading a new project.  The project stakeholders are economists, software developers and product managers, distributed around the world across many organizations.
 
-`The challenge is to get this community to converge around an overall project direction, then for the community to prioritize features during software development.`
+The challenge is to get this community to converge around an overall project direction, then for the community to prioritize features during software development.
 
-`Adding to the challenge: project assets are distributed across multiple repositories.  There is a website repo, the core software, a documentation repository, a presentation repository, and a white-paper repository.`
+Adding to the challenge: project assets are distributed across multiple repositories.  There is a website repo, the core software, a documentation repository, a presentation repository, and a white-paper repository.
 
-`Don has access to a brand-new system that provides a distributed version of 'standup poker'.  With this system, Don enters all stakeholders into the project team roster.  Don can periodically allocate tokens to team members. Team members can then vote by publishing futures contracts against issues in the repo issue trackers, funding contracts with their allocated tokens. `
+Don has access to a brand-new system that provides a distributed version of 'standup poker'.  With this system, Don enters all stakeholders into the project team roster.  Don can periodically allocate tokens to team members. Team members can then vote by publishing futures contracts against issues in the repo issue trackers, funding contracts with their allocated tokens.
 
-`Developers, economists and marketers can take contracts.  At the end of every quarter, a recognition award is given for the project contributor who closes the most contract value.`
+Developers, economists and marketers can take contracts.  At the end of every quarter, a recognition award is given for the project contributor who closes the most contract value.
+
+
+#### Arbitrage
+
+Joe wants emoji on his blog. Joe sees that the project has an existing bug 31337: "Add emoji support." Joe proposes a smart contract: I will      invest $9 if I can collect $10 on Sept. 1 if bug 31337 is unfixed. Jane sees the smart contract proposal, and understands that the blog project can only support emoji if the template package that it depends on supports them.  Jane becomes an arbitrageur by taking the "fixed" side of Joe's contract, and the "unfixed" side of the "Add emoji support" bug in the template project.
+
+Joe does not have to know the dependency relationship, and the market gives the arbitrageur an incentive to collect information about multiple dependent bugs into the best place to fix them.
+
+
+#### Front-running
+
+Dudley Do-Right's open source project has a bug in it, users are offering to buy the "unfixed" side of the contract in order to incentivize a fix, and a trader, Eve, realizes that Dudley would be unlikely to let the bug go unfixed. Eve takes the "fixed" side of the contract before Dudley wakes
+up.  The deal means that the market gets information on the likelihood of the bug being fixed, but the developer doing the work does not profit from it.
+
+This is a "picking up nickels in front of a steamroller" trading strategy. Eve is accepting the risk of Dudley burning out, writing a long Medium piece on how open source is full of FAIL, and never fixing a bug again.
+
+Front-running game theory could be interesting. If developers get sufficiently annoyed by front-running, they could delay fixing certain bugs until after the end of the relevant contracts. A credible threat to do this might make front-runners get out of their positions at a loss.
+
+
+#### Security information leakage
+
+Ernie and Bert discover a software vulnerability.  Bert sells it to foreign spies.  Ernie wants to get a piece of the action, too, but doesn't want Bert to know, so he trades on a relevant CVE prediction. Neither Bert nor the foreign spies know who is making the prediction, but the market movement gives white-hat researchers a clue on where the vulnerability can be found.
+
+
+#### Open source metrics
+
+Chad manages a web site that depends on open source projects for long-term technology stack decisions. Chad hires a data scientist to report on project credibility and stability, and they use prices and volumes on bug futures as a more credible signal of interest in a project than raw activity numbers.
+
+
+#### Bot farms
+
+Bots might have several roles.
+
+ * Move investments out of duplicate bugs. (Take a "fixed" position in the original and an "unfixed" position in the duplicate, or vice versa.)
+
+ * Make small investments in bugs that appear valid based on project history and interactions by trusted users.
+
+ * Track activity across projects and social sites to identify qualified bug fixers who are unlikely to fix a bug within the time frame of a contract, and take "unfixed" positions on bugs relevant to them.
+
+ * For companies: when a bug is mentioned in an internal customer support ticketing system, buy "unfixed" on that bug.  Map confidential customer needs to possible fixers.
+
+ * Parse the dependency relationships among projects, and automatically invest in projects on which a company's tech stack depends.
+
+
+#### Partial work
+
+Joe wants animated ASCII art in his blog.  He buys the "unfixed" side of a tracking bug, in the expectation that he will lose but incentivize the fix.
+
+Jane decides to fix it, does the work, and posts a pull request that would close the bug.  But the maintainer is on vacation, leaving Jane's  
+pull request unmerged.  Another developer, Mark, is willing to take on the delay and risk of merging the work, and buys out Jane's position.
+
+
+#### Bug triage
+
+Bob spends a lot of time on a project's bug tracker, modifying metadata: assigning a bug to the correct subsystem, identifying dependency relationships, cleaning up spam, and moving invalid bugs into a support ticket tracker or forum.
+
+Bob makes small market gains from modifying bug metadata in a way that makes them more likely to be resolved.  He uses a simple interface where he estimates the likelihood that a bug will be fixed by a certain date, and the software calculated and places the appropriate trades.  
+
+
+#### Translation
+
+Hans is a participant in an open source project where most of the developers speak one language. When an end user reports a bug in a different language that Hans knows, he posts a translation in order to help the developers fix it. When he believes that his translation is likely to increase the likelihood that the bug will be fixed, he can trade on his knowledge.
+
 
 ## Functional Specs
 
