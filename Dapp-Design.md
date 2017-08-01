@@ -1,7 +1,7 @@
 # Table of Contents
 
-1. [Functional Specs](#functional-specs)
 1. [User Stories](#user-stories)
+1. [Functional Specs](#functional-specs)
 1. [IPC Discussion](#ipc-discussion)
 1. [Comparables](#comparables)
 1. [Potentially Crazy Feature Ideas](#feature-ideas)
