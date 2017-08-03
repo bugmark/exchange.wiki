@@ -91,11 +91,17 @@ Bob spends a lot of time on a project's bug tracker, modifying metadata: assigni
 
 Bob makes small market gains from modifying bug metadata in a way that makes them more likely to be resolved.  He uses a simple interface where he estimates the likelihood that a bug will be fixed by a certain date, and the software calculated and places the appropriate trades.  
 
-
 #### Translation
 
 Hans is a participant in an open source project where most of the developers speak one language. When an end user reports a bug in a different language that Hans knows, he posts a translation in order to help the developers fix it. When he believes that his translation is likely to increase the likelihood that the bug will be fixed, he can trade on his knowledge.
 
+#### Reputation through a Secondary Market
+
+Alice knows Sam and Bob.  Sam is a reliable coder and Bob is a domain expert with a solid understanding of the projects he participates in.  
+
+In a secondary market (or some other extension of bugmark), she makes a bet that all rewards Sam countparties this year will close, and that all of Bobs bets will be counterpartied.
+
+There is no reason secondary markets cannot be formed on the bug market data - this is all verifiable, immutable data.  
 
 ## Functional Specs
 
