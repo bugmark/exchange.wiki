@@ -19,7 +19,7 @@ Design docs, mockups from the initial project launch.  That repo doesn't get upd
 
 ### The [bugmark-slides](https://github.com/mvscorg/bugmark-slides) repo:
 
-Presentations.  There is an intro presentation that covers a lot of use cases in that repo.
+Presentations.  There is an intro presentation that covers a lot of use cases in that repo.  If you don't know anything about this project, then go to that repo and figure out how to view that presentation.
 
 # Status: 
 
