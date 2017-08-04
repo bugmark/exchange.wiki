@@ -2,16 +2,24 @@ A [Mountain View Smart Contracts](http://mountainviewsmartcontracts.com/) projec
 
 We are developing a decentralized market to connect peer-production to capital incentives.
 
-# Repo Organization
+# Project Organization
 
-This repo contains:
+### This repo [bugmark](https://github.com/mvscorg/bugmark/wiki/Home):
 
+* Primary project wiki
 * Oracles
 * Web2 admin apps for the Oracles
-* The Market Dapp and associated contracts
+* Web2 end-user app for the market
+* The Market Dapp: web3 user interface for the market and associated smart contracts
 * Example Payout and Scoring Algos
 
-The [bugmark-design](https://github.com/mvscorg/bugmark-design) repo contains some mocks and user docs.
+#### The [bugmark-design](https://github.com/mvscorg/bugmark-design) repo:
+
+Design docs, mockups from the initial project launch.  That repo doesn't get updated as often as the code repos - it's more of a place to put snapshots of our design thinking in - and results from design sprints.  If you are looking for day to day design and implementation work (use case discussions, milestones, issues) - this wiki has more up to date info.
+
+### The [bugmark-slides](https://github.com/mvscorg/bugmark-slides) repo:
+
+Presentations.  There is an intro presentation that covers a lot of use cases in that repo.
 
 # Status: 
 
