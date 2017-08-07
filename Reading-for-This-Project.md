@@ -72,4 +72,8 @@ Interview with the creator: https://www.dash.org/2017/07/07/evanonthecryptoshow.
 
 2) District0x adds market features to Aragon: https://district0x.io/docs/district0x-whitepaper.pdf
 
+### CryptoEconomics
+
+1) Vitalik overview - REQUIRED: https://www.youtube.com/watch?v=pKqdjaH1dRo
+
 
