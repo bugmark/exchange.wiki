@@ -21,3 +21,16 @@
 ## That take crytpocurrency and are in production
 
 Hrmmm...not many.
+
+## Decentralized markets that are interesting and we could learn from
+
+https://variabl.io/#/
+
+https://cryptoderivatives.market/
+
+https://etherdelta.github.io/#PLU-ETH
+
+http://ethex.market/
+
+https://melon.network/
+
