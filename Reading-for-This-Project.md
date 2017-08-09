@@ -76,4 +76,6 @@ Interview with the creator: https://www.dash.org/2017/07/07/evanonthecryptoshow.
 
 1) Vitalik overview - REQUIRED: https://www.youtube.com/watch?v=pKqdjaH1dRo
 
+2) Overview of some game-theory vocab in the context of bitcoin: https://blockgeeks.com/guides/cryptocurrency-game-theory/
+
 
