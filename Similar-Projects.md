@@ -22,6 +22,8 @@
 
 Hrmmm...not many.
 
+# Others
+
 ## Decentralized markets that are interesting and we could learn from
 
 https://variabl.io/#/
