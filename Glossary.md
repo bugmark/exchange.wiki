@@ -10,11 +10,9 @@ This is my advice on using the word blockchain - if you want to be clear:
 3) _**Blockchain**_ (n.) - A decentralized database with consensus on write.  Other functionality may be included. 
  Examples: bitcoin, ethereum, dash.
 
-4) _**Blockchain Technology**_ (n.) - Tech that is necessary implement a Blockchain, as in 3.  Blockchain Technology normally includes a consensus mechanism (i.e. PoW, PoS), a persistence layer (usually an event stream tied to the consensus mechanism), and a wire protocol.  
+4) _**Blockchain Technology**_ (n.) - Tech that is necessary implement a Blockchain, as in 3.  Blockchain Technology normally includes a consensus mechanism (i.e. PoW, PoS), a persistence layer (usually an event stream tied to the consensus mechanism), and a wire protocol.  I wouldn't normally include underlying tech in this kind of definition, but maybe you could.
 
-5) Blockchain-based (a.) - I'll get back to this.
-
-Note that a whole lot of applied math and computer science are required to build some blockchain systems.  There are also a number of problems in applied math and cs that blockchain systems solve, often in new and unique ways.  
+5) _**Blockchain-based**_ (a.) - I'll get back to this.  A whole lot of applied math and computer science are required to build some blockchain-based systems.  There are also a number of problems in applied math and cs that blockchain-based systems solve, often in new and unique ways.  That's the way you use blockchain-based.  
 
 Use 3 and 4 exclusively - never 1 or 2.  If you must use 1 or 2, you should declare your new definition immediately, as in:
 
