@@ -11,7 +11,7 @@ C) _**Blockchain**_ (n.) - (1) A decentralized database with consensus on write 
 
 D) _**Blockchain Technology**_ (n.) - Tech that is necessary implement a Blockchain, as in 3.  Blockchain Technology normally includes a consensus mechanism (i.e. PoW, PoS), a persistence layer (usually an event stream tied to the consensus mechanism), and a wire protocol.  I wouldn't normally include underlying tech in this kind of definition, but maybe you could.
 
-E) _**Blockchain-based**_ (a.) - I'll get back to this.  A whole lot of applied math and computer science are required to build some blockchain-based systems.  There are also a number of problems in applied math and cs that blockchain-based systems solve, often in new and unique ways.  That's the way you use blockchain-based.  
+E) _**Blockchain-based**_ (a.) - I'll get back to this.  I use this to describe something that requires a blockchain to work.  I don't use this to describer things that require only the cryptography, networking, or cs tech primitives underlying a blockchain.  A whole lot of applied math and computer science are required to build some blockchain-based systems.  There are also a number of problems in applied math and cs that blockchain-based systems solve, often in new and unique ways.  The underlying tech is not a blockchain, and is not blockchain-based.  
 
 Never use A or B.  If you must use A or B, you should declare your new definition immediately, as in:
 
