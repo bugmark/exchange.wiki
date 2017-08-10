@@ -14,4 +14,4 @@ Use 3 and 4 exclusively - never 1 or 2.  If you must use 1 or 2, you should decl
 
 “We are paying close attention to distributed ledger technology, or blockchain, recognizing this may represent the most significant development in many years in payments, clearing and settlement,” Ms. Brainard said.
 
-But recognize that you are muddying the waters further, and your definition will never be consistent with academic literature or colloquial usage.
+But recognize that you are muddying the waters further, and your definition will never be consistent with academic literature or colloquial usage.  It is also a tell that you might not want to express.
