@@ -7,6 +7,8 @@ A) Blockchain (DO NOT USE) - A philosophy of science of ambiguous nature.  Don't
 
 B) Blockchain (DO NOT USE) - A specific, but undeclared, blockchain that the author had in mind when he used the term.  Don't say: "Blockchain made it possible to eliminate the central bank of Foo, stabilizing the economy."  Instead say: "Bitcoin made it possible..." or "Ethereum made it possible..."
 
+C) The Blockchain (DO NOT USE) - A stand-in, often used as a proper noun, meaning: Any blockchain, All blockchains, or blockchain technology.  Don't say: "The blockchain is the new database — get ready to rewrite everything."  Instead say: "Blockchains are the new databases..." or "Blockchain tech is the new db tech...". 
+
 C) _**Blockchain**_ (n.) - (1) A decentralized database with consensus on write - usually constructed as an event stream of "blocks".  Other functionality may be included.  Examples: bitcoin, ethereum, dash. (2) The database utilized by a particular blockchain.  Typically this refers to the all blocks that have achieved consensus, but if you are discussing problems that occur during consensus, you might be talking about a "chain" of "blocks" that have not all achieved consensus.  People refer to data that is stored in a block as "on-chain", and to code that is executed in blocks that have achieved consensus as being executed "on-chain".
 
 D) _**Blockchain Technology**_ (n.) - Tech that is necessary implement a Blockchain, as in 3.  Blockchain Technology normally includes a consensus mechanism (i.e. PoW, PoS), a persistence layer (usually an event stream tied to the consensus mechanism), and a wire protocol.  I wouldn't normally include underlying tech in this kind of definition, but maybe you could.
