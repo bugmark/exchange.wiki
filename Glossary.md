@@ -4,7 +4,7 @@ TBD - we're working on this in a google doc - the key thing is to use financial 
 
 ### Blockchain
 
-This is my advice on using the word blockchain - if you want to be clear:
+This is my advice on using the word blockchain - if you want to be clear.  It's an *opinion*, as the terms are evolving, but I think it's fair advice at the time of this writing:
 
 A) Blockchain (DO NOT USE) - A philosophy of science of ambiguous nature.  Don't say: "Governments will be changed by blockchain."  Instead, say: "Governments will be changed by blockchain technology.", or: "Governments will increase the transparency, security, and functionality of voting systems using blockchain technology."
 
