@@ -5,7 +5,7 @@ This is my advice on using the word blockchain - if you want to be clear:
 
 A) Blockchain (DO NOT USE) - A philosophy of science of ambiguous nature.  Don't say: "Governments will be changed by blockchain."  Instead, say: "Governments will be changed by blockchain technology.", or: "Governments will increase the transparency, security, and functionality of voting systems using blockchain technology."
 
-B) Blockchain (DO NOT USE) - A specific, but undeclared, blockchain that the author had in mind when he used the term.  Don't say: "Blockchain made it possible to eliminate the central bank of Foo, stabilizing the economy."  Instead say: "Bitcoin made it possible..." or "Ethereum made it possible."
+B) Blockchain (DO NOT USE) - A specific, but undeclared, blockchain that the author had in mind when he used the term.  Don't say: "Blockchain made it possible to eliminate the central bank of Foo, stabilizing the economy."  Instead say: "Bitcoin made it possible..." or "Ethereum made it possible..."
 
 C) _**Blockchain**_ (n.) - (1) A decentralized database with consensus on write - usually constructed as an event stream of "blocks".  Other functionality may be included.  Examples: bitcoin, ethereum, dash. (2) The database utilized by a particular blockchain.  Typically this refers to the all blocks that have achieved consensus, but if you are discussing problems that occur during consensus, you might be talking about a "chain" of "blocks" that have not all achieved consensus.  People refer to data that is stored in a block as "on-chain", and to code that is executed in blocks that have achieved consensus as being executed "on-chain".
 
