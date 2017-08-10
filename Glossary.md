@@ -1,7 +1,7 @@
 
 ### Note: How to use the word Blockchain
 
-1) Blockchain (DO NOT USE) - a philosophy of science of ambiguous nature
+1) Blockchain (DO NOT USE) - a philosophy of science of ambiguous nature.
 
 2) Blockchain (DO NOT USE) - a set of technologies that implement some functionality, or some random blockchain that the author had in mind when he used the term.
 
