@@ -17,4 +17,4 @@ Never use A or B.  If you must use A or B, you should declare your new definitio
 
 “We are paying close attention to distributed ledger technology, or blockchain, recognizing this may represent the most significant development in many years in payments, clearing and settlement,” Ms. Brainard said.
 
-But recognize that you may be muddying the waters further, and your definition will probably never be consistent with academic literature or colloquial usage.  Stick to the basics and your writing will be clear today, and into the future.
+But recognize that in making your own definition, you may be muddying the waters further, and your definition will probably never be consistent with academic literature or colloquial usage.  Stick to the basics and your writing will be clear today, and into the future.
