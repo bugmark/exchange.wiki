@@ -78,4 +78,8 @@ Interview with the creator: https://www.dash.org/2017/07/07/evanonthecryptoshow.
 
 2) Overview of some game-theory vocab in the context of bitcoin: https://blockgeeks.com/guides/cryptocurrency-game-theory/
 
+### Market Economics
+
+1) Vickrey - usage of auction terminology - http://robotics.eecs.berkeley.edu/~wlr/228aF04/Vickrey61.pdf
+
 
