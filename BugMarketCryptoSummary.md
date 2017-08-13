@@ -5,13 +5,13 @@ The goal of this page is to prevent you from having to read a dozen whitepapers 
 
 ## Preliminary stuff
 
+It is helpful to understand the mechanics of [hash functions](https://en.wikipedia.org/wiki/Hash_function) and [public-key cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography).  Don't have time to restate them.
+
 ### Byzantine Generals Problem
 
 The Byzantine Generals problem: You are trying to do something that will only work if you coordinate nodes, and you have some unreliable communications, and some unreliable nodes.  How?
 
 Solutions generally involve securing communications first and a system of voting second.
-
-(TBD: Hash functions, public key crypto)
 
 ### HashCash
 
