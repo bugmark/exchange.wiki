@@ -52,6 +52,8 @@ Right now I am numbering these sequentially, starting with 1 at the top of each 
 
 2) Maker Sai: https://blog.makerdao.com/2017/06/05/introducing-sai/
 
+Another maker article focusing on the stablecoin: https://thecontrol.co/stablecoins-a-holy-grail-in-digital-currency-b64f3371e111 
+
 ### Innovative networks
 
 1) Bitcoin (decentralized consensus): https://bitcoin.org/bitcoin.pdf
