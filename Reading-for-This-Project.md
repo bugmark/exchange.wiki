@@ -83,6 +83,8 @@ Interview with the creator: https://www.dash.org/2017/07/07/evanonthecryptoshow.
 
 ### Market Economics
 
-1) Vickrey - usage of auction terminology - http://robotics.eecs.berkeley.edu/~wlr/228aF04/Vickrey61.pdf
+1) Vickrey - for usage of auction terminology - http://robotics.eecs.berkeley.edu/~wlr/228aF04/Vickrey61.pdf
+
+2) Peyton, Jones, Eber - How to write a financial contact - fascinating! - https://www.microsoft.com/en-us/research/wp-content/uploads/2000/09/pj-eber.pdf
 
 
