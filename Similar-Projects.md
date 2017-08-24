@@ -2,7 +2,7 @@
 # Rules:
 
 * Only list open-source projects.
-* There is *no* competition list - all similar projects are collaborators, peers, partners, inspiration, and *market participants*!  Markets with only one player are dysfunctional.
+* There is no competition list - all similar projects are collaborators, peers, partners, inspiration, and *market participants*.  Markets with only one player are dysfunctional.
 
 # Open Source Bounty systems 
 
@@ -35,4 +35,11 @@ https://etherdelta.github.io/#PLU-ETH
 http://ethex.market/
 
 https://melon.network/
+
+## Contract-builder type projects
+
+https://www.agrello.org
+
+https://blockcat.io/
+
 
