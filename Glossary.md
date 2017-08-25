@@ -1,3 +1,43 @@
-### Internal terms for market objects
+# Official terminology
 
-TBD - we're working on this in a google doc - the key thing is to use financial industry terms wherever appropriate for internal systems and APIs, and map those to different sets of terms used in UIs that are specific to markets that we are running (i.e. our internal terms for bid/ask/contract will be different from the UI terms used in feature poker, for example).
+## Internal terms for market objects
+
+#### Match Params
+
+Criteria that match the state of an issue at a time.  We include the time in this.
+
+Meta-example: {Match_Param_ID, Repo_URL, Issue_Number, Status(Open/Closed/Etc), Labels[], Date}
+
+Real-world-example: {13452345, https://github.com/mvscorg/bugmark, 28, Closed, , 1/1/2018}
+
+#### Bid
+
+Initial offer on a set of match params.
+
+Meta-example: {Bid_ID, Match_Param_ID, Amount_in_eth, [True/False]}
+
+Real-world-example: {74564356, 13452345, 1, TRUE}
+
+#### Ask
+
+Matching offer for a bid - taking the other side of a bid - cannot be made without a bid.
+
+Meta-example: {Ask_ID, Bid_ID}
+
+#### Cross
+
+A matching bid/ask pair.  We say that when we have a matching bid and ask that "we have a cross."
+
+It is easy to match a single bid and ask together if they are for the same amount.
+
+We are currently developing the algorithmic mechanisms for matching multiple bids and asks into one cross.
+
+Meta-example: {Cross_ID, Ask_ID[], Bid_ID[]}
+ 
+
+
+
+
+
+
+
