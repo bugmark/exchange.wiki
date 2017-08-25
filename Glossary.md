@@ -12,9 +12,9 @@ Real-world-example: {13452345, https://github.com/mvscorg/bugmark, 28, Closed, ,
 
 #### Bid
 
-Initial offer on a set of match params.
+Initial offer on a set of match params.  No odds for now.
 
-Meta-example: {Bid_ID, Match_Param_ID, Amount_in_eth, [True/False]}
+Meta-example: {Bid_ID, Owner_ID, Match_Param_ID, Amount_in_eth, [True/False]}
 
 Real-world-example: {74564356, 13452345, 1, TRUE}
 
@@ -22,7 +22,16 @@ Real-world-example: {74564356, 13452345, 1, TRUE}
 
 Matching offer for a bid - taking the other side of a bid - cannot be made without a bid.
 
+There are several ways to implement this.  Here is one that is essentially only a bid (we could eliminate the "ask" terminology if we use something like this, and make everything bids.  I like this best:
+
+Real-world-example: {74564356, 13452345, 1, FALSE}  
+
+// this "ask" takes the other side of the bid above - it's just a bid that the match params will prove false.
+
+Here is another that must fully take the other side of a bid:
+
 Meta-example: {Ask_ID, Bid_ID}
+
 
 #### Cross
 
@@ -33,7 +42,8 @@ It is easy to match a single bid and ask together if they are for the same amoun
 We are currently developing the algorithmic mechanisms for matching multiple bids and asks into one cross.
 
 Meta-example: {Cross_ID, Ask_ID[], Bid_ID[]}
- 
+
+//two arrays of bids that take either side of a set of match params.
 
 
 
