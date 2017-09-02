@@ -103,6 +103,14 @@ In a secondary market (or some other extension of bugmark), she makes a bet that
 
 There is no reason secondary markets cannot be formed on the bug market data - this is all verifiable, immutable data.  
 
+#### Vendor proves that they have a healthy interest in product quality
+
+Joan is managing the development of a new retail site. She is selecting a database, and looking for a high-quality one.
+
+Ray is a sales rep for an open-source database vendor. When preparing his sales deck for a meeting with Joan, he includes a live ticker from the database's bug futures market, to show that few issues are open and the market expects them to be resolved quickly.  The ticker is provided by an open-source metrics company that runs an "index fund" on the database's bug futures.
+
+Rose is the Director of Product Marketing for the database vendor. She invests in "fixed" futures on the "index fund" in order to add a strong quality signal to the database vendor's marketing message.
+
 ## Functional Specs
 
 [[Dapp-V0-Functional-Specs|Dapp-V0-Functional-Specs]] - basic success flow of minimal smart contract
