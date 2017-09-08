@@ -1,7 +1,9 @@
 
-[[Dapp Design|Dapp Design]]
+[[Dapp Design|Dapp Design]] - includes use cases
 
 [[Design Sprints|Design Sprints]]
+
+[[Glossary|Glossary]]
 
 [Mailing List (Google Group)](https://groups.google.com/forum/#!forum/moz_xdmarket)
 
