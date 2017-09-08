@@ -34,6 +34,8 @@ Here is another that must fully take the other side of a bid:
 
 Meta-example: {Ask_ID, Bid_ID}
 
+***Suggested replacements for this term***: Eliminate it entirely.  It's just a bid.  There are bits on the true and false side of match params.  We don't need two terms for these.
+
 
 #### Cross
 
