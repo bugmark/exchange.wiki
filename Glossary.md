@@ -10,6 +10,8 @@ Meta-example: {Match_Param_ID, Repo_URL, Issue_Number, Status(Open/Closed/Etc), 
 
 Real-world-example: {13452345, https://github.com/mvscorg/bugmark, 28, Closed, , 1/1/2018}
 
+***Suggested replacements for this term***: aspect
+
 #### Bid
 
 Initial offer on a set of match params.  No odds for now.
@@ -20,9 +22,9 @@ Real-world-example: {74564356, 13452345, 1, TRUE}
 
 #### Ask
 
-Matching offer for a bid - taking the other side of a bid - cannot be made without a bid.
+Matching offer for a bid - taking the other side of a bid - a bid that cannot be made without an existing bid.  
 
-There are several ways to implement this.  Here is one that is essentially only a bid (we could eliminate the "ask" terminology if we use something like this, and make everything bids.  I like this best:
+There are several ways to implement this.  Here is one that is essentially only a bid (we could eliminate the "ask" terminology if we use something like this, and make everything bids.  One way:
 
 Real-world-example: {74564356, 13452345, 1, FALSE}  
 
