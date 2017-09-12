@@ -34,6 +34,15 @@ Don has access to a brand-new system that provides a distributed version of 'sta
 
 Developers, economists and marketers can take contracts.  At the end of every quarter, a recognition award is given for the project contributor who closes the most contract value.
 
+#### Partial Work
+
+We want people to be able to trade in and out of a position, like a
+conventional futures market.
+
+This is important for incentivizing partial work -- which is a key
+thing that futures markets can do but other systems have trouble with.
+
+https://blog.zgp.org/some-ways-that-bug-futures-markets-differ-from-open-source-bounties/
 
 #### Arbitrage
 
