@@ -12,7 +12,7 @@ Bugmark takes a different strategy than the bug bounty systems that you might be
 
 Bugmark sits in between crowdsourcing and crowdfunding.  It provides more rewards than typical crowdsourcing (real money), lower transaction costs than typical crowdfunding (no campaign required).  It offers more incentivization options than a bug bounty system.
 
-Positions are tradable, which allows us to incentivize things like project management and human resources work.  You can buy positions on issues and work them, trade them, or subcontract them.  It also allow someone to buy a position in a bug fix, do part of the work, and resell the position, taking a fee for their partial work.
+Positions are tradable, which allows us to incentivize things like project management and human resources work.  You can buy positions on issues and work them, trade them, or subcontract them.  Tradable positions allow someone to buy a position in a bug fix, do part of the work, and resell the position, taking a fee for their partial work.
 
 Bugmark should introduce pricing signals into peer-produced projects that have not been present to date, without centralizing the projects further.
 
