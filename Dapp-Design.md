@@ -26,7 +26,6 @@ Ultimately, bugmark could also be self supporting on it's own market.
 
 Joe wants emoji on his blog. Joe sees that the project has an existing bug 31337: "Add emoji support." Joe proposes a smart contract: I will invest $9 if I can collect $10 on Sept. 1 if bug 31337 is unfixed. Jane sees the smart contract proposal. She counter-offers: I will invest $1 and collect $10 on Sept. 1 if bug 31337 is fixed. The smart contract is formed automatically. Joe invests $9.25 and Jane invests $1.25. Jane fixes the bug and the project maintainer closes it. She receives $10. The oracle that closed the smart contract receives $0.50.
 
-
 #### CVE
 
 Jane writes a program to analyze security data and runs a study that shows that libraries that have substantial code formatting changes without adding new test code are more likely to have security issues discovered. She makes a list of libraries with this property, and, for each one. proposes to enter into a futures contract that will pay her if an entry in the CVE database contains a link to the library.
@@ -34,7 +33,6 @@ Jane writes a program to analyze security data and runs a study that shows that 
 Frank maintains an image thumbnailing library that he believes is an exception to Jane's theory, because he has fuzz-tested and audited it. He forms one contract with Jane on his own library.
 
 Mary is making a web site. She needs a library for image thumbnailing, so she looks at the market to see where it predicts that vulnerabilities will be found. She chooses Frank's library. Later she signs up with a service that will buy "CVE discovered" futures on all of a site's dependencies, in order to lower the risk of unpredictable updates by incentivizing more work like Frank's.
-
 
 #### Feature Poker
  
@@ -50,13 +48,34 @@ Developers, economists and marketers can take contracts.  At the end of every qu
 
 #### Partial Work
 
-We want people to be able to trade in and out of a position, like a
-conventional futures market.
+Rich knows that he can fix issue #123 in the Gravity Whitepaper repo: "create and embed diagrams visually describing the three capabilites models in section 4".
+
+He sees that Sally has opened 100 dollar TRUE bet on the claim: "Issue #123 in the Gravity repo will be open on 1/1/19".  That 100 dollars is effectively a bounty on fixing the issue.
+
+Rich bets 100 dollars that claim will be FALSE, because he knows he can close it.
+
+Rich gets two out of the three images done, then life happens.  Something comes up, he has to travel, and he realizes he doesn't have time to finish the work before the deadline.
+
+So Rich checks in his partial work for all the world to see, then bets 50 dollars that the original claim will be TRUE, effectively adding 50 bucks to the bounty on resolving this issue.
+
+Joe takes the other side of Rich's new bet by betting 50 dollars that the original claim will be FALSE - Joe here is betting 50 dollars that the bug will be fixed - with the intention of checking in that last image, and closing out the issue.
+
+Joe checks in the last image, and closes out the issue.
+
+Sallys 100 dollars, which was held in escrow by the system, goes to Rich.
+
+Rich had two bets open, one with Sally, for 100 dollars.  On that bet, he collects his 100 dollars and the 100 that Sally put up.  He comes out 100 dollars ahead, on this bet, and Sally got the work she desired done at the price she was willing to pay.
+
+Rich's other bet, with Joe, held 50 bucks in escrow from Rich, and 50 bucks in escrow from Joe.  Joe gets his 50 dollars back, plus the 50 dollars Rich put up.  Joe comes out ahead 50 dollars.
+
+In the end, Rich comes out ahead 50 dollars, having done partial work on the issue.
+
+Point being: We want people to be able to trade in and out of a position, like a conventional futures market.
 
 This is important for incentivizing partial work -- which is a key
 thing that futures markets can do but other systems have trouble with.
 
-https://blog.zgp.org/some-ways-that-bug-futures-markets-differ-from-open-source-bounties/
+See: https://blog.zgp.org/some-ways-that-bug-futures-markets-differ-from-open-source-bounties/
 
 #### Arbitrage
 
