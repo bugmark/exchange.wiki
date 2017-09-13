@@ -1,5 +1,5 @@
 
-[[Dapp Design|Dapp Design]] - includes use cases
+[[Design|Design]] - includes use cases
 
 [[Design Sprints|Design Sprints]]
 
