@@ -16,6 +16,8 @@ Real-world-example: {13452345, https://github.com/mvscorg/bugmark, 28, Closed, ,
 
 Initial offer on a set of match params.  No odds for now.
 
+We have been saying that there is a "bid side" of a cross, which we equate to the "buy side" and the "offer to pay for a fix" side.
+
 Meta-example: {Bid_ID, Owner_ID, Match_Param_ID, Amount_in_eth, [True/False]}
 
 Real-world-example: {74564356, 13452345, 1, TRUE}
@@ -23,6 +25,8 @@ Real-world-example: {74564356, 13452345, 1, TRUE}
 #### Ask
 
 Matching offer for a bid - taking the other side of a bid - a bid that cannot be made without an existing bid.  
+
+We have been saying that the ask side is the "sell side" or the "offer to fix an issue" side.
 
 There are several ways to implement this.  Here is one that is essentially only a bid (we could eliminate the "ask" terminology if we use something like this, and make everything bids.  One way:
 
@@ -34,7 +38,7 @@ Here is another that must fully take the other side of a bid:
 
 Meta-example: {Ask_ID, Bid_ID}
 
-***Suggested replacements for this term***: Eliminate it entirely.  It's just a bid.  There are bits on the true and false side of match params.  We don't need two terms for these.
+***Suggested replacements for this term***: Eliminate it entirely.  It's just a bid.  A user can make bids on the true and false side of match params.  We don't need two terms for these.
 
 
 #### Cross
