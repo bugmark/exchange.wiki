@@ -8,13 +8,11 @@
 
 ## Elevator Pitch
 
-Bugmark is a marketplace for tasks. 
+Bugmark is a marketplace for tasks.  
 
-Positions are tradable, which allows us to incentivize things like project management and human resources work.  Users can buy positions on issues and work them, trade them, or subcontract them.  
+Positions are tradable, which allows us to incentivize things like project management and human resources work.  Users can buy positions on issues and work all or part of them, trade them, or subcontract them.  
 
-Tradable positions support partial work - they allow someone to buy a position in a bug fix, do part of the work, and resell the position, taking a fee for their partial work.
-
-Bugmark introduces pricing signals into peer-produced projects that have not been present to date, without centralizing the projects further.  Security issues are an example of the type of information that can be produced by bugmark, it's price and volume data signalling the severity of the issue.  
+Bugmark introduces pricing signals into peer-produced projects that have not been present to date, without centralizing the projects further.  Security evaluations are an example of the type of information that can be produced by bugmark, it's price and volume data signalling the severity of the issue.  
 
 Another key feature of Bugmark is that it is extensible.  Payout algorithms can be defined and added to issues - so an issue can pay out in a way that incentivizes, for instance, the search for root cause bug fixes.
 
