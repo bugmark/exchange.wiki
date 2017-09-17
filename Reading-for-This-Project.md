@@ -8,6 +8,8 @@ Right now I am numbering these sequentially, starting with 1 at the top of each 
 
 3) Dominant assurance markets - project proposer must have skin in the game - http://mason.gmu.edu/~atabarro/PrivateProvision.pdf
 
+4) https://blog.zgp.org/some-ways-that-bug-futures-markets-differ-from-open-source-bounties/
+
 ## Algorithms - Prediction Markets, Scoring Rules, Payout Rules, etc.
 
 1) Elicitation of Personal Probabilities and Forecasts. L. J. Savage, Journal of the American Statistical Association, 66(336):783-801, 1971.
