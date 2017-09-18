@@ -1,5 +1,6 @@
 ## **All files for Step 01 Workshops Vision & Focus** ##
-(Elevator Pitches, Tridas, System Objects / Feature Prio) https://drive.google.com/open?id=0B69ZYdrCrLuCTDNoazZXQ1lNeGM
+https://drive.google.com/open?id=0B69ZYdrCrLuCTDNoazZXQ1lNeGM
+* You'll find inside all the docs: Elevator Pitches, Tridas, System Objects / Feature Prio
 
 *****
 
