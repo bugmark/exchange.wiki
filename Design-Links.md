@@ -1,11 +1,11 @@
-## **All files for Step 01 Workshops Vision & Focus** ##
+## **01 Documents concerning our Workshops Vision & Focus** ##
 https://drive.google.com/open?id=0B69ZYdrCrLuCTDNoazZXQ1lNeGM
 * You'll find inside all the docs: Elevator Pitches, Tridas, System Objects / Feature Prio
 
 *****
 
 
-## **Documents for the 4-day Design Sprint:** ## 
+## ** 02 Documents for the 4-day Design Sprint:** ## 
 https://drive.google.com/open?id=0B69ZYdrCrLuCLXRCT1ZiLWRtV1k
 * Please spend no longer than one hour on your lofi sketches. 
 * Sketching in teams is encouraged.
