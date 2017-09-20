@@ -5,6 +5,8 @@ Primarily addressing potential problems post-mozfest research with implementing 
 
 ## Do financial incentives to fix bugs kill other incentives, like altruism?
 
+## What if: Right before a contract on a bug fix is about to close, I just hit the close button myself on github, fooling the Oracle into thinking I have done verified work?
+
 ## What if: Having bet 50 bucks I could fix a bug, I get sick right before I check in, and lose my money?
 
 ## How will you deal with front-running?
