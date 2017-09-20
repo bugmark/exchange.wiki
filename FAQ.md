@@ -11,8 +11,8 @@ Primarily addressing potential problems post-mozfest research with implementing 
 
 ### How will you deal with front-running?
 
-### How can this be legal?  Is this gambling?  Are these securities?
-
 ### Can we somehow use/does it make sense to use the findings of behavioral theories like loss & risk aversion and prospect theory (related to the topic of losing money and decreasing motivation) without creating dark patterns?
 
+### Will Bugmark become an extra forum that dilutes project discussions or hosts harassment?
 
+We are designing Bugmark to avoid these. This includes avoiding making user profiles and free-form chat features.
