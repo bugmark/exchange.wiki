@@ -44,6 +44,11 @@ Right now I am numbering these sequentially, starting with 1 at the top of each 
 
 3) https://lists.linuxfoundation.org/mailman/roster/oss-health-metrics
 
+## Prediction Markets and the Law
+
+1) http://www.tomwbell.com/writings/PrivatePMs&theLaw.pdf
+
+
 ## CryptoCurrency backgrounders
 
 [[Summary of all the crypto stuff you need to know|BugMarketCryptoSummary]]
