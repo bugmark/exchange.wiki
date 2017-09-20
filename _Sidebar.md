@@ -1,7 +1,6 @@
+[[FAQ|FAQ]] - Frequently Asked Questions
 
 [[Design|Design]] - includes use cases
-
-[[Design Sprints|Design Sprints]]
 
 [[Glossary|Glossary]]
 
