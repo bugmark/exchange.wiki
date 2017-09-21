@@ -1,7 +1,7 @@
 
 Primarily addressing potential problems post-mozfest research with implementing a public market:
 
-Status: just started this faq, so bear with us.
+**Status:** just started this faq, so bear with us.
 
 ### Why are you doing this?
 
