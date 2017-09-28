@@ -1,5 +1,7 @@
 # Official terminology
 
+**Status:** This terminology is under active development.  We're working on picking terminology for internal use that applies to more use cases, allows odds to be used, and is consistent with financial terminology.  We should note that we hope that no end user is ever exposed to these terms - these terms are for internal use.
+
 ## Internal terms for market objects
 
 #### Match Params
