@@ -16,7 +16,7 @@ Real-world-example: {13452345, https://github.com/mvscorg/bugmark, 28, Closed, ,
 
 Initial offer on a set of match params.  No odds for now.
 
-We have been saying that there is a "bid side" of a cross, which we equate to the "buy side" and the "offer to pay for a fix" side.  This has also been called the "unfixed side", as in "I bought $100 of the unfixed side of that bug to incentivize someone to solve the problem."
+We have been saying that there is a "bid side" of a cross, which we equate to the "buy side" and the "offer to pay for a fix" side.  This has also been called the "unfixed side", as in "I bought $100 of the unfixed side of that bug to incentivize someone to solve the problem."  You might be able to remember it better by calling it the "It is going to be fixed..." side, which better relates to the prediction you are making.
 
 Meta-example: {Bid_ID, Owner_ID, Match_Param_ID, Amount_in_eth, [True/False]}
 
@@ -26,7 +26,7 @@ Real-world-example: {74564356, 13452345, 1, TRUE}
 
 Matching offer for a bid - taking the other side of a bid - a bid that cannot be made without an existing bid.  
 
-We have been saying that the ask side is the "sell side" or the "offer to fix an issue" side.  This has also been called the "fixed side", as in "I bought $100 of the fixed side and will fix it shortly to collect my dough."
+We have been saying that the ask side is the "sell side" or the "offer to fix an issue" side.  This has also been called the "fixed side" (or "it is going to be fixed...side", as in "I bought $100 of the fixed side and will fix it shortly to collect my dough."
 
 There are several ways to implement this.  Here is one that is essentially only a bid (we could eliminate the "ask" terminology if we use something like this, and make everything bids.  One way:
 
