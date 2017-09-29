@@ -18,6 +18,8 @@ Another key feature of Bugmark is that it is extensible.  Payout algorithms can 
 
 Ultimately, bugmark could also be self supporting on it's own market.
 
+See also: [The FAQ](https://github.com/mvscorg/bugmark/wiki/FAQ#why-are-you-doing-this)
+
 ## User Stories
 
 #### Emoji
