@@ -8,15 +8,15 @@
 
 ## Elevator Pitch
 
-Bugmark is a marketplace for tasks.  
+Bugmark is a marketplace for tasks, implemented as futures contracts on the status of issues in a bug tracker.
 
-Positions are tradable, which allows us to incentivize things like project management and human resources work.  Users can buy positions on issues and work all or part of them, trade them, or subcontract them.  
+All market positions are tradable, which allows us to incentivize things like project management and human resources work.  Users can buy positions on issues and work all or part of them, trade them, or subcontract them.  
 
-Bugmark introduces pricing signals into peer-produced projects that have not been present to date, without centralizing the projects further.  Security evaluations are an example of the type of information that can be produced by bugmark, it's price and volume data signalling the severity of the issue.  
+Bugmark introduces pricing signals into peer-produced projects that have not been present to date, without centralizing the projects further.  Security evaluations are an example of the type of information that can be produced by bugmark. Price and volume data provide a signal of the severity of a known issue, or the likelihood of discovery of a yet-unknown issue.
 
 Another key feature of Bugmark is that it is extensible.  Payout algorithms can be defined and added to issues - so an issue can pay out in a way that incentivizes, for instance, the search for root cause bug fixes.
 
-Ultimately, bugmark could also be self supporting on it's own market.
+Ultimately, Bugmark could also be self supporting on its own market.
 
 See also: [The FAQ](https://github.com/mvscorg/bugmark/wiki/FAQ#why-are-you-doing-this)
 
@@ -24,7 +24,12 @@ See also: [The FAQ](https://github.com/mvscorg/bugmark/wiki/FAQ#why-are-you-doin
 
 #### Emoji
 
-Joe wants emoji on his blog. Joe sees that the project has an existing bug 31337: "Add emoji support." Joe proposes a smart contract: I will invest $9 if I can collect $10 on Sept. 1 if bug 31337 is unfixed. Jane sees the smart contract proposal. She counter-offers: I will invest $1 and collect $10 on Sept. 1 if bug 31337 is fixed. The smart contract is formed automatically. Joe invests $9.25 and Jane invests $1.25. Jane fixes the bug and the project maintainer closes it. She receives $10. The oracle that closed the smart contract receives $0.50.
+Joe wants emoji on his blog. Joe sees that the project has an existing bug 31337: "Add emoji support." In order to incentivize a fix, Joe proposes a smart contract:
+
+<q>I will invest $18 if I can collect $20 on Sept. 1 if bug 31337 is unfixed.</q>
+
+Jane sees the smart contract proposal. She counter-offers: <q>I will invest $2 and collect $20 on Sept. 1 if bug 31337 is fixed.</q> The smart contract is formed automatically. Joe invests $18.25 and Jane invests $2.25. Jane fixes the bug and the project maintainer closes it. She receives $20. The oracle that closed the smart contract receives $0.50. Joe loses his investment, but gains the feature, which he values more highly.
+
 
 #### CVE
 
@@ -34,52 +39,28 @@ Frank maintains an image thumbnailing library that he believes is an exception t
 
 Mary is making a web site. She needs a library for image thumbnailing, so she looks at the market to see where it predicts that vulnerabilities will be found. She chooses Frank's library. Later she signs up with a service that will buy "CVE discovered" futures on all of a site's dependencies, in order to lower the risk of unpredictable updates by incentivizing more work like Frank's.
 
-#### Feature Poker
- 
-Don is a Director of Innovation, leading a new project.  The project stakeholders are economists, software developers and product managers, distributed around the world across many organizations.
-
-The challenge is to get this community to converge around an overall project direction, then for the community to prioritize features during software development.
-
-Adding to the challenge: project assets are distributed across multiple repositories.  There is a website repo, the core software, a documentation repository, a presentation repository, and a white-paper repository.
-
-Don has access to a brand-new system that provides a distributed version of 'standup poker'.  With this system, Don enters all stakeholders into the project team roster.  Don can periodically allocate tokens to team members. Team members can then vote by publishing futures contracts against issues in the repo issue trackers, funding contracts with their allocated tokens.
-
-Developers, economists and marketers can take contracts.  At the end of every quarter, a recognition award is given for the project contributor who closes the most contract value.
 
 #### Partial Work
 
-Rich knows that he can fix issue #123 in the Gravity Whitepaper repo: "create and embed diagrams visually describing the three capabilites models in section 4".
+Rich knows that he can fix issue #123 in the Gravity Whitepaper repo: "create and embed diagrams visually describing the three capabilities models in section 4".
 
-He sees that Sally has opened 100 dollar TRUE bet on the claim: "Issue #123 in the Gravity repo will be open on 1/1/19".  That 100 dollars is effectively a bounty on fixing the issue.
+He sees that Sally has proposed to form a smart contract that would pay her $100 in the event that "Issue #123 in the Gravity repo remains unfixed on 1/1/19". Sally offers to buy the UNFIXED side of the contract for $80.
 
-Rich bets 100 dollars that claim will be FALSE, because he knows he can close it.
+Rich invests $20 to buy the other side of the contract: a claim that that issue will be fixed on that data. Rich gets two out of the three images done, then life happens.  Something comes up, he has to travel, and he realizes he doesn't have time to finish the work before the deadline.
 
-Rich gets two out of the three images done, then life happens.  Something comes up, he has to travel, and he realizes he doesn't have time to finish the work before the deadline.
+So Rich checks in his partial work for all the world to see, then offers to sell his side of the contract for $50.
 
-So Rich checks in his partial work for all the world to see, then bets 50 dollars that the original claim will be TRUE, effectively adding 50 bucks to the bounty on resolving this issue.
+Joe buys out Rich's position, with the intention of checking in that last image, and closing out the issue. Joe checks in the last image, and closes out the issue.
 
-Joe takes the other side of Rich's new bet by betting 50 dollars that the original claim will be FALSE - Joe here is betting 50 dollars that the bug will be fixed - with the intention of checking in that last image, and closing out the issue.
+In the end, Rich comes out ahead $50, having done partial work on the issue. Joe has a gain of $30.  Sally has a loss of $80, but has the diagrams that she needs.
 
-Joe checks in the last image, and closes out the issue.
-
-Sallys 100 dollars, which was held in escrow by the system, goes to Rich.
-
-Rich had two bets open, one with Sally, for 100 dollars.  On that bet, he collects his 100 dollars and the 100 that Sally put up.  He comes out 100 dollars ahead, on this bet, and Sally got the work she desired done at the price she was willing to pay.
-
-Rich's other bet, with Joe, held 50 bucks in escrow from Rich, and 50 bucks in escrow from Joe.  Joe gets his 50 dollars back, plus the 50 dollars Rich put up.  Joe comes out ahead 50 dollars.
-
-In the end, Rich comes out ahead 50 dollars, having done partial work on the issue.
-
-Point being: We want people to be able to trade in and out of a position, like a conventional futures market.
-
-This is important for incentivizing partial work -- which is a key
-thing that futures markets can do but other systems have trouble with.
-
-See: https://blog.zgp.org/some-ways-that-bug-futures-markets-differ-from-open-source-bounties/
+Tradable contracts are important for incentivizing partial work -- which is a key thing that [futures markets can do but pure open source bounty systems have trouble with](https://blog.zgp.org/some-ways-that-bug-futures-markets-differ-from-open-source-bounties/).
 
 #### Arbitrage
 
-Joe wants emoji on his blog. Joe sees that the project has an existing bug 31337: "Add emoji support." Joe proposes a smart contract: I will      invest $9 if I can collect $10 on Sept. 1 if bug 31337 is unfixed. Jane sees the smart contract proposal, and understands that the blog project can only support emoji if the template package that it depends on supports them.  Jane becomes an arbitrageur by taking the "fixed" side of Joe's contract, and the "unfixed" side of the "Add emoji support" bug in the template project.
+Joe wants emoji on his blog. Joe sees that the project has an existing bug 31337: "Add emoji support." Joe proposes a smart contract: I will invest $9 if I can collect $10 on Sept. 1 if bug 31337 is unfixed.
+
+Jane sees the smart contract proposal, and understands that the blog project can only support emoji if the template package that it depends on supports them.  Jane becomes an arbitrageur by taking the "fixed" side of Joe's contract, and the "unfixed" side of the "Add emoji support" bug in the template project.
 
 Joe does not have to know the dependency relationship, and the market gives the arbitrageur an incentive to collect information about multiple dependent bugs into the best place to fix them.
 
@@ -93,15 +74,22 @@ This is a "picking up nickels in front of a steamroller" trading strategy. Eve i
 
 Front-running game theory could be interesting. If developers get sufficiently annoyed by front-running, they could delay fixing certain bugs until after the end of the relevant contracts. A credible threat to do this might make front-runners get out of their positions at a loss.
 
+We are planning to conduct more research to understand the risks of front-running, and how to design a market that is resistant to it.
+
 
 #### Security information leakage
 
 Ernie and Bert discover a software vulnerability.  Bert sells it to foreign spies.  Ernie wants to get a piece of the action, too, but doesn't want Bert to know, so he trades on a relevant CVE prediction. Neither Bert nor the foreign spies know who is making the prediction, but the market movement gives white-hat researchers a clue on where the vulnerability can be found.
 
+A possible positive externality from BugMark is the potential to _reduce_ the trustworthiness of underground vulnerability markets. The existence of a system that motivates those who know about zero-day vulnerabilities to leak information, and enables those leaks to take place with high confidentiality, may tend to lower the expected rewards of selling vulnerabilities in underground markets and drive more vulnerability sales to maintainer or vendor operated bounty programs.
+
+This is an area where further research is necessary.
+
 
 #### Open source metrics
 
-Chad manages a web site that depends on open source projects for long-term technology stack decisions. Chad hires a data scientist to report on project credibility and stability, and they use prices and volumes on bug futures as a more credible signal of interest in a project than raw activity numbers.
+Chad manages a web site that depends on open source projects for long-term technology stack decisions. Chad hires a data scientist to report on project credibility and stability, and they use prices and volumes on bug futures as a credible signal of project quality and developer interest.
+
 
 
 #### Bot farms
@@ -123,8 +111,7 @@ Bots might have several roles.
 
 Joe wants animated ASCII art in his blog.  He buys the "unfixed" side of a tracking bug, in the expectation that he will lose but incentivize the fix.
 
-Jane decides to fix it, does the work, and posts a pull request that would close the bug.  But the maintainer is on vacation, leaving Jane's  
-pull request unmerged.  Another developer, Mark, is willing to take on the delay and risk of merging the work, and buys out Jane's position.
+Jane decides to fix it, does the work, and posts a pull request that would close the bug.  But the maintainer is on vacation, leaving Jane's  pull request unmerged.  Another developer, Mark, is willing to take on the delay and risk of merging the work, and buys out Jane's position.
 
 
 #### Bug triage
@@ -133,17 +120,18 @@ Bob spends a lot of time on a project's bug tracker, modifying metadata: assigni
 
 Bob makes small market gains from modifying bug metadata in a way that makes them more likely to be resolved.  He uses a simple interface where he estimates the likelihood that a bug will be fixed by a certain date, and the software calculated and places the appropriate trades.  
 
+
 #### Translation
 
 Hans is a participant in an open source project where most of the developers speak one language. When an end user reports a bug in a different language that Hans knows, he posts a translation in order to help the developers fix it. When he believes that his translation is likely to increase the likelihood that the bug will be fixed, he can trade on his knowledge.
 
+
 #### Reputation through a Secondary Market
 
-Alice knows Sam and Bob.  Sam is a reliable coder and Bob is a domain expert with a solid understanding of the projects he participates in.  
+Alice knows Sam and Bob.  Sam is a reliable coder and Bob is a domain expert with a solid understanding of the projects he participates in.  In a secondary market, she invests in the outcome that all bugs on which Sam works this year, and all bugs reported by Bob, will be fixed successfully.
 
-In a secondary market (or some other extension of bugmark), she makes a bet that all rewards Sam countparties this year will close, and that all of Bobs bets will be counterpartied.
+Neither worker achieves a 100% success rate, but Alice makes a profit by successfully predicting their general success level. (There is no reason secondary markets cannot be formed on the bug market data - this is all verifiable, immutable data.)
 
-There is no reason secondary markets cannot be formed on the bug market data - this is all verifiable, immutable data.  
 
 #### Vendor proves that they have a healthy interest in product quality
 
@@ -152,6 +140,16 @@ Joan is managing the development of a new retail site. She is selecting a databa
 Ray is a sales rep for an open-source database vendor. When preparing his sales deck for a meeting with Joan, he includes a live ticker from the database's bug futures market, to show that few issues are open and the market expects them to be resolved quickly.  The ticker is provided by an open-source metrics company that runs an "index fund" on the database's bug futures.
 
 Rose is the Director of Product Marketing for the database vendor. She invests in "fixed" futures on the "index fund" in order to add a strong quality signal to the database vendor's marketing message.
+
+
+#### Confidential incentivization of software quality improvements
+
+Anna is CIO of a bank, and the back office is running OpenAbandonWare 0.1, a widely used but no longer maintained software package. She is interested in incentivizing enough work on the package to see a measurable increase in the market-measured software reputation of the bank's stack -- but does not want to leak information about where the potentially vulnerable software component is installed.
+
+#### Arbitrage of hour-backed currencies and bug futures
+
+[Evan](https://evancoin.com/) offers a personal cryptocurrency backed by hours of his work time. His "Evancoin" is trading at $250. Misha discovers a bug that he believes Evan could fix in two hours, and $1000 of FIXED is available for $250.  Misha buys 2 Evancoin for $500, and a $1000 Bugmark FIXED contract for $750. Misha redeems his 2 Evancoin for the two hours of work, Evan fixes the bug, and Misha makes a $750 profit on his Bugmark position and a $250 profit overall.
+
 
 ## Functional Specs
 
