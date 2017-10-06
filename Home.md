@@ -1,6 +1,4 @@
-A [Mountain View Smart Contracts](http://mountainviewsmartcontracts.com/) project.
-
-We are developing a decentralized market to connect peer-production to capital incentives.
+Bugmark is a system for trading futures contracts on issues in a software bug tracker, being developed with market design from Incentives Research, software development from [Mountain View Smart Contracts](http://mountainviewsmartcontracts.com/), and support from the [Mozilla open source experiments program](https://wiki.mozilla.org/Innovation/Open_Source_Experiments).
 
 # Project Organization
 
@@ -39,10 +37,7 @@ See the [[Dapp Design|Dapp Design]] page to discuss the prototype for now.
 
 # Demo
 
-We are not ready for a demo, but we will want to do this to get feedback, so Don has started prepping an outline:
+Join us [at Mozfest in London](https://github.com/MozillaFoundation/mozfest-program-2017/issues/414) for a live Bugmark workshop and trading session.
 
+Demo outline (in progress):
 https://docs.google.com/document/d/1kXR05L6qgmfwwtaEBCHO0pmpcR-pAI6P6S6D2viA2NE/edit
-
-Once we hit M1 and our demo is out, we'll change that description page to a live Dapp/Web2 demo link on testnet.
-
-
