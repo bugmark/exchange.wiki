@@ -20,11 +20,13 @@
 
 ## That take crytpocurrency and are in production
 
-Hrmmm...not many.
+Hrmmm...not many as of this writing.
 
 # Others
 
 ## Decentralized markets that are interesting and we could learn from
+
+https://gitcoin.io
 
 https://variabl.io/#/
 
