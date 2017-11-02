@@ -8,6 +8,10 @@
 
 [StandardBounties](https://github.com/ConsenSys/StandardBounties)
 
+[Status Open Bounty](https://openbounty.status.im/)
+
+[GitCoin](https://gitcoin.io)
+
 ## That take cryptocurrency and are in production
 
 [CommitEth](https://github.com/status-im/commiteth)
@@ -25,8 +29,6 @@ Hrmmm...not many as of this writing.
 # Others
 
 ## Decentralized markets that are interesting and we could learn from
-
-https://gitcoin.io
 
 https://variabl.io/#/
 
