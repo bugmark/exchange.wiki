@@ -1,8 +1,6 @@
 
 Primarily addressing potential problems post-mozfest research with implementing a public market:
 
-**Status:** just started this faq, so bear with us.
-
 ### Why are you doing this?
 
 Because we want to help the people with the best skills and information contribute to solving the most important problems for collaborative projects.
@@ -36,3 +34,30 @@ TBD - we're doing some research on this one.
 ### Will Bugmark become an extra forum that dilutes project discussions or hosts harassment?
 
 We are designing Bugmark to avoid these. This includes avoiding making user profiles and free-form chat features. In fact, our design philosophy is to allow no free form text of any kind.  We don't need to allow that for any feature we can envision being useful.
+
+### Why use blockchain technology for this?
+
+What can you do with a decentralized, automatable, transparent, immutable, permissionless, publicly maintained system anyway? 
+
+In many use cases, you can reduce fraud and build something predictable, survivable, and efficient - something you can trust long term.
+
+These are desirable characteristics of long lasting systems in which the stakes are high and the number of participants is greater than one.
+
+Think about accounting, voting, governance, central banking (and banking in general), law and ***markets*** - where we are playing.
+
+Blockchain tech is not the only tech for the job - but it is the best tech for the job in many cases.
+
+Here are a few reasons we find it interesting:
+
+* Create more trustworthy markets with verifiable, immutable records.  Why trust us?  Don't.  Verify.
+* Standards based, resellable, programmable tokens - broad ecosystem of exchanges - including decentralized exchanges - you gain liquidity and advanced instruments without the risk and expense of building a broader market.
+* Reporting automation is easy (relatively) and pretty convincing (see how aragonOS does delgatecall).
+* Incentivization integration - tons of potential, here - this is a deep topic.
+* Survivable - bus factor infinite.  Scaling and uptime of on-chain stuff is automatic.
+* Collaborative development is the norm - apps decomposed into APIs that an ecosystem can evolve - and there is a big ecosystem out there already to integrate with - much of which expands ***market capabilities*** and governance.
+* Tradable tokens on exchanges do not just create liquidity - they provide advanced trading products and help you create options, derivatives, insurance, without implementing those - more than one market gets access.
+* Tradable tokens also, of course, make it possible to transfer ownership easily, and in a relatively verifiable manner - you don’t get that free anywhere else.
+* Tokens are programmable, and can have complex characteristics - expiry, usage restriction, upgrades, etc.  
+* This is all a tremendous value, and should increase the utility and verifiability.  It’s pretty compelling in a lot of use cases.
+
+There is also a case to be made that pseudanonymous accounts might expand the user base in security information markets.
