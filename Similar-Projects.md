@@ -8,13 +8,14 @@
 
 [StandardBounties](https://github.com/ConsenSys/StandardBounties)
 
+## That take cryptocurrency and are in production
+
+[CommitEth](https://github.com/status-im/commiteth)
+
 [Status Open Bounty](https://openbounty.status.im/)
 
 [GitCoin](https://gitcoin.io)
 
-## That take cryptocurrency and are in production
-
-[CommitEth](https://github.com/status-im/commiteth)
 
 # Open Source Prediction Markets 
 
