@@ -39,6 +39,17 @@ Frank maintains an image thumbnailing library that he believes is an exception t
 
 Mary is making a web site. She needs a library for image thumbnailing, so she looks at the market to see where it predicts that vulnerabilities will be found. She chooses Frank's library. Later she signs up with a service that will buy "CVE discovered" futures on all of a site's dependencies, in order to lower the risk of unpredictable updates by incentivizing more work like Frank's.
 
+#### Root Cause Fixes
+
+This is a more complex use case in which a payout algorithm is chosen that requires payment be made in installments.  Alice fixes bug A, and starts receiving payments.  If, during the installment payment period, Bob fixes bug B, and bug B is the root cause of bug A, then remaining payments redirect to Bob.  This is just one example of Malvikas work on incentivizing deep fixes that can be incentivized with pluggable payout algos. 
+
+#### Liquidity Trades
+
+This is a simple side-effect of tradable contracts but it is worth mentioning.
+
+If you own the fixed side of a contract (paying for a fix), and need to get your money out, you can sell your side of the contract partway through the fix (before the bug is entirely fixed, checked in, reviewed, etc.) - you will probably have to sell at a discount, effectively sponsoring the fix during the time you held your side of the contract.
+ 
+If the underlying task of a contract is verified completed, but contract maturation has not been reached, then the person who completed the task can check in, and offer to sell her side of the contract - this is a no brainer for an investor to purchase, as the task has been verified - the fixer just wants the liquidity right away instead of later - should be easy to arrange and depending on the price this can be fair and amenable to all.
 
 #### Partial Work
 
@@ -55,6 +66,7 @@ Joe buys out Rich's position, with the intention of checking in that last image,
 In the end, Rich comes out ahead $50, having done partial work on the issue. Joe has a gain of $30.  Sally has a loss of $80, but has the diagrams that she needs.
 
 Tradable contracts are important for incentivizing partial work -- which is a key thing that [futures markets can do but pure open source bounty systems have trouble with](https://blog.zgp.org/some-ways-that-bug-futures-markets-differ-from-open-source-bounties/).
+
 
 #### Arbitrage
 
