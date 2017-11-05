@@ -178,6 +178,7 @@ Anna is CIO of a bank, and the back office is running OpenAbandonWare 0.1, a wid
 List here projects with design elements that we might want to emulate
 
 - Augur https://app.augur.net/
+- Gitcoin https://gitcoin.co/about
 - Gnosis https://gnosis.pm/
 - Good Judgement https://www.gjopen.com/
 - Iowa Electronic Markets http://tippie.biz.uiowa.edu/iem/
