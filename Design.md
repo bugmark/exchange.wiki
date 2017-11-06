@@ -162,6 +162,17 @@ Anna is CIO of a bank, and the back office is running OpenAbandonWare 0.1, a wid
 
 [Evan](https://evancoin.com/) offers a personal cryptocurrency backed by hours of his work time. His "Evancoin" is trading at $250. Misha discovers a bug that he believes Evan could fix in two hours, and $1000 of FIXED is available for $250.  Misha buys 2 Evancoin for $500, and a $1000 Bugmark FIXED contract for $750. Misha redeems his 2 Evancoin for the two hours of work, Evan fixes the bug, and Misha makes a $750 profit on his Bugmark position and a $250 profit overall.
 
+## Contract Design Doc
+
+https://docs.google.com/document/d/1nPgE3RSMw2uZrSuCoN7LBqBi2YKI_sIk2M_PVbnmG-U/edit
+
+## New Design wireframes
+
+https://projects.invisionapp.com/share/CRE3H73X8#/screens
+
+## Usability Testing Script
+
+https://docs.google.com/document/d/1aUuRTFgvh5fOnSPOLr3dSaOr33ao8NiW7tUXxPo1XMs/edit?ts=59eeafa6
 
 ## Functional Specs
 
