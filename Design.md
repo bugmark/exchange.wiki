@@ -2,6 +2,9 @@
 
 1. [User Stories](#user-stories)
 1. [Functional Specs](#functional-specs)
+1. [Contract Design Doc](#contract-design-doc)
+1. [New Design wireframes](#new-design-wireframes)
+1. [Usability Testing Script](#usability-testing-script)
 1. [IPC Discussion](#ipc-discussion)
 1. [Comparables](#comparables)
 1. [Potentially Crazy Feature Ideas](#feature-ideas)
