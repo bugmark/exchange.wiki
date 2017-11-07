@@ -54,8 +54,8 @@ Here are a few reasons we find it interesting:
 * Survivable - bus factor infinite.  Scaling and uptime of on-chain stuff is automatic.  Constructs like smart Contracts, IPFS, ENS, all exist on "User Run Infrastructure".
 * Collaborative development is the norm - apps are decomposed into APIs that evolve - and there is a big ecosystem out there already to integrate with - much of which expands ***market capabilities*** and governance.
 * Standards based, resellable, programmable tokens can list on a broad ecosystem of exchanges - including decentralized exchanges - you gain liquidity and advanced instruments without the risk and expense of building a broader market.
-* Tradable tokens on exchanges do not just create liquidity - they provide advanced trading products and help you create options, derivatives, insurance, without implementing those - more than one market gets access.
-* Tradable tokens also, of course, make it possible to transfer ownership easily, and in a relatively verifiable manner - you don’t get that free anywhere else.
+* Tradable tokens on exchanges do not just create liquidity - they provide advanced trading products and help you create options, derivatives, insurance - without having to implement those - more than one market gets access.
+* Tradable tokens also, of course, make it possible to transfer ownership easily, and in a relatively verifiable manner - you don’t get that free anywhere else.  Owners of tokens (and most cryptocurrency in general) can take *total* control of their money.
 * Tokens are programmable, and can have complex characteristics - expiry, usage restriction, upgrades, etc.  
 * There is also a case to be made that pseudonymous accounts and complex privacy mechanisms (using SNARKS STARKS, etc.) might increase privacy or expand user bases in apps like security information markets.
 * Incentivization integration - tons of potential, here - this is a deep topic.
