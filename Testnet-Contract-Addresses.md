@@ -1,2 +1,4 @@
 
-Latest testnet market address:
+Latest rinkeby event store address:
+
+0x12603dc1d2d2277abb6b46ab122d8ca514397e16
