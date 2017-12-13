@@ -24,7 +24,7 @@
 
 # Others
 
-### In the bounty or futures market space - projects that we should talk to
+### Projects that we should talk to and learn from
 
 [Giveth](https://giveth.io/)
 
