@@ -4,11 +4,11 @@
 * Only list open-source projects.
 * There is no competition list - all similar projects are collaborators, peers, partners, inspiration, and *market participants*.  Markets with only one player are dysfunctional.
 
-# Open Source Bounty systems 
+# Open Source Bounty systems and similar
+
+### That take cryptocurrency and are in production
 
 [StandardBounties](https://github.com/ConsenSys/StandardBounties)
-
-## That take cryptocurrency and are in production
 
 [CommitEth](https://github.com/status-im/commiteth)
 
@@ -16,20 +16,19 @@
 
 [GitCoin](https://gitcoin.io)
 
-
 # Open Source Prediction Markets 
 
 [Gnosis](https://docs.gnosis.pm/en/latest/)
 
 [Augur](https://github.com/AugurProject/augur)
 
-## That take crytpocurrency and are in production
-
-Hrmmm...not many as of this writing.
-
 # Others
 
-## Decentralized markets that are interesting and we could learn from
+### In the bounty or futures market space - projects that we should talk to
+
+[Giveth](https://giveth.io/)
+
+### Decentralized markets that are interesting and we could learn from
 
 https://variabl.io/#/
 
