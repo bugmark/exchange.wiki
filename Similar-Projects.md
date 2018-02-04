@@ -8,19 +8,21 @@
 
 ### That take cryptocurrency and are in production
 
-[StandardBounties](https://github.com/ConsenSys/StandardBounties)
-
 [CommitEth](https://github.com/status-im/commiteth)
 
-[Status Open Bounty](https://openbounty.status.im/)
+[FundRequest](https://fundrequest.io/index)
 
 [GitCoin](https://gitcoin.io)
 
+[StandardBounties](https://github.com/ConsenSys/StandardBounties)
+
+[Status Open Bounty](https://openbounty.status.im/)
+
 # Open Source Prediction Markets 
 
-[Gnosis](https://docs.gnosis.pm/en/latest/)
-
 [Augur](https://github.com/AugurProject/augur)
+
+[Gnosis](https://docs.gnosis.pm/en/latest/)
 
 # Others
 
@@ -30,8 +32,6 @@
 
 ### Decentralized markets that are interesting and we could learn from
 
-https://variabl.io/#/
-
 https://cryptoderivatives.market/
 
 https://etherdelta.github.io/#PLU-ETH
@@ -39,6 +39,8 @@ https://etherdelta.github.io/#PLU-ETH
 http://ethex.market/
 
 https://melon.network/
+
+https://variabl.io/#/
 
 ## Contract-builder type projects
 
